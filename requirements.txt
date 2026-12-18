@@ -1,0 +1,3 @@
+# YT-History Scraper has no third-party dependencies.
+# It only uses the Python standard library, so there is nothing to install.
+# Requires Python 3.8 or newer.

@@ -1,0 +1,21 @@
+# Scraper output (your personal history)
+yt_history_output/
+*/history.json
+*/history.csv
+video_tags.json*
+debug_page*.json
+thumbs/
+search_*.html
+search_*.csv
+
+# Login cookies: never commit these
+cookies*.txt
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
